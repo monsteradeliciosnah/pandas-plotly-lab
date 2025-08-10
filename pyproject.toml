@@ -1,0 +1,10 @@
+[project]
+name = "pandas-plotly-lab"
+version = "0.1.0"
+description = "CLI to read a CSV and produce a Plotly HTML report"
+authors = [{name="Lord Nibbler"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2.2","plotly>=5.22.0","typer>=0.12.3"]
+[project.scripts]
+ppl = "ppl.cli:app"
